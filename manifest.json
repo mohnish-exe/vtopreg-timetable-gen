@@ -8,8 +8,7 @@
     "storage"
   ],
   "host_permissions": [
-    "*://*.vit.ac.in/*",
-    "*://*/*vtop*",
+    "https://vtopregcc.vit.ac.in/*",
     "http://localhost/*",
     "http://127.0.0.1/*",
     "file:///*"
@@ -30,8 +29,7 @@
   "content_scripts": [
     {
       "matches": [
-        "*://*.vit.ac.in/*",
-        "*://*/*vtop*",
+        "https://vtopregcc.vit.ac.in/*",
         "http://localhost/*",
         "http://127.0.0.1/*",
         "file:///*"
